@@ -1,0 +1,35 @@
+{
+  "model_type": "logistic_regression",
+  "decision_threshold": 0.7400000000000002,
+  "validation_metrics": {
+    "auc": 0.7311952280222306,
+    "accuracy": 0.887,
+    "f1": 0.3391812865497076,
+    "threshold": 0.7400000000000002
+  },
+  "all_candidates": {
+    "logistic_regression": {
+      "auc": 0.7311952280222306,
+      "accuracy": 0.887,
+      "f1": 0.3391812865497076,
+      "threshold": 0.7400000000000002
+    },
+    "gradient_boosting": {
+      "auc": 0.7060346073497917,
+      "accuracy": 0.842,
+      "f1": 0.3130434782608696,
+      "threshold": 0.16000000000000003
+    }
+  },
+  "features": [
+    "tenure_months",
+    "monthly_charges",
+    "total_charges",
+    "num_support_tickets",
+    "has_addon",
+    "avg_usage_hours",
+    "payment_delay_days",
+    "contract_type"
+  ],
+  "n_training_rows": 5000
+}
