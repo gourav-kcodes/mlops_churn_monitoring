@@ -1,8 +1,5 @@
 """
-Population Stability Index (PSI), implemented from scratch — the same
-philosophy as the other two projects in this portfolio: the formula is
-short enough that importing it from a library would hide more than it
-saves.
+Population Stability Index (PSI)
 
 PSI compares a reference distribution (training data) against a current
 distribution (recent production data) for one feature at a time. It buckets
@@ -13,9 +10,6 @@ expected%) across bins. The result is roughly:
     0.1 - 0.25  -> moderate shift, worth watching
     > 0.25      -> significant shift, worth investigating
 
-These thresholds are an informal industry convention (originally from
-credit-scoring model monitoring), not a statistical guarantee — see the
-README's Limitations section for what that does and doesn't mean.
 """
 
 import numpy as np
