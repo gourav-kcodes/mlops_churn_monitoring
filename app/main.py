@@ -1,12 +1,11 @@
 """
 FastAPI serving layer. Loads the trained pipeline once at startup (not per
-request — reloading a model from disk on every call is a common, easy
-performance mistake), serves predictions, and logs every request and
+request), serves predictions, and logs every request and
 response to disk.
 
 That logging is not incidental — it's the entire data source the monitoring
 system in monitoring/ depends on. A model with no request logging cannot be
-monitored after deployment, no matter how good the model itself is.
+monitored after deployment.
 """
 
 import csv
