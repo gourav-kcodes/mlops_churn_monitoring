@@ -1,9 +1,6 @@
 """
 Synthetic subscription-churn data, built deliberately rather than pulled
-from a real dataset — same reasoning as the RAG project's hand-built eval
-set: this lets drift be injected at a known point with a known mechanism,
-so the monitoring system built later in this project can be checked against
-ground truth instead of just trusted to work.
+from a real dataset.
 
 Two distinct kinds of drift are injected into the production stream at
 day 60, on purpose, because they behave completely differently and a real
@@ -16,11 +13,7 @@ monitoring system needs to handle both:
 
 2. CONCEPT DRIFT: the relationship between num_support_tickets and churn
    gets stronger (simulated support-quality drop), but the distribution of
-   num_support_tickets itself does NOT change. Input drift monitoring will
-   see nothing wrong here. The only way to catch this is by eventually
-   comparing predictions to real outcomes — which is also why production
-   ML systems need outcome monitoring, not just input monitoring, even
-   though outcome labels are usually delayed in the real world.
+   num_support_tickets itself does NOT change.
 """
 
 import numpy as np
