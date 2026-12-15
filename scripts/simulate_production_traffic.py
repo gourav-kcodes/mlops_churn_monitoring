@@ -1,7 +1,6 @@
 """
 Replays 120 simulated days of customer scoring against the *actual running*
-API over real HTTP — not by calling the model directly in-process — so the
-logging path being tested is the exact one a real deployment would use.
+API over real HTTP.
 
 True outcomes are written to a separate "ground truth" log, completely
 disconnected from what gets sent to the API, mirroring how outcome labels
