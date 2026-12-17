@@ -69,8 +69,7 @@ def _generate_labels(df: pd.DataFrame, drifted: bool, rng: np.random.Generator) 
 
 
 def generate_training_data(n: int = 5000, seed: int = 42) -> pd.DataFrame:
-    """Training data is always drawn from the non-drifted process — exactly
-    what a model would have been trained on before any of this happened."""
+    """Training data is always drawn from the non-drifted process."""
     rng = np.random.default_rng(seed)
     df = _generate_features(n, drifted=False, rng=rng)
     churn, prob = _generate_labels(df, drifted=False, rng=rng)
