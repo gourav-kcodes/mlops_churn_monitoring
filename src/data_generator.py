@@ -1,7 +1,4 @@
 """
-Synthetic subscription-churn data, built deliberately rather than pulled
-from a real dataset.
-
 Two distinct kinds of drift are injected into the production stream at
 day 60, on purpose, because they behave completely differently and a real
 monitoring system needs to handle both:
