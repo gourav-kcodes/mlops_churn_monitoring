@@ -1,7 +1,7 @@
 """
 Checks the feature pipeline does what it needs to for safe serving:
 produces the right shape, and doesn't crash on a category it never saw
-during training — which will happen eventually in any real deployment.
+during training.
 """
 
 import numpy as np
