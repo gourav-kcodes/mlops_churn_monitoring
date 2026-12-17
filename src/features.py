@@ -1,12 +1,9 @@
 """
 A single sklearn Pipeline bundling preprocessing + model together, so the
 exact same fitted transformation logic that ran at training time also runs
-at serving time. Reimplementing feature engineering separately in the API
-layer is a classic, easy-to-miss source of training/serving skew — the
-training code says one thing, the serving code says something subtly
-different, and the bug only shows up as unexplained production accuracy
-drift. Shipping one object that does both raw-input-in, prediction-out
-eliminates that failure mode by construction, not by discipline.
+at serving time. 
+Reimplementing feature engineering separately in the API
+layer.
 """
 
 from sklearn.compose import ColumnTransformer
