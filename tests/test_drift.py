@@ -1,7 +1,5 @@
 """
-Sanity checks for PSI — same philosophy as the rest of this portfolio:
-verify the formula against cases where the correct answer is known, not
-just that the code runs without crashing.
+Sanity checks for PSI - verify the formula against cases where the correct answer is known.
 """
 
 import numpy as np
