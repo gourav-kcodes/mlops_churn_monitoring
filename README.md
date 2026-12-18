@@ -1,7 +1,7 @@
 # End-to-End MLOps Pipeline with Drift Monitoring
 
 A churn prediction model taken all the way from training to a served API
-to a monitoring system that catches its own degradation — including the
+to a monitoring system that catches its own degradation - including the
 specific, demonstrated case where input-drift monitoring alone would have
 missed it.
 
@@ -12,7 +12,7 @@ simulated 120-day production stream, starting on day 60, and the monitoring
 system in this project responds to them very differently:
 
 **1. Covariate drift** (a simulated price increase: `monthly_charges` shifts
-upward) is caught immediately and unambiguously:
+upward):
 
 ![Input drift over time](results/figures/drift_over_time.png)
 
