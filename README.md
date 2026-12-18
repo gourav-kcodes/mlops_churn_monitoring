@@ -91,7 +91,7 @@ drift out of sync with training.
 
 - **Models**: logistic regression and gradient boosting are both trained
   and compared on a validation split; the one with higher validation AUC
-  is kept. (Logistic regression won in the run behind these results —
+  is kept. (Logistic regression won in the run behind these results -
   AUC 0.731 vs. 0.705)
 - **Decision threshold**: tuned to maximize validation F1 rather than left
   at the default 0.5, which matters a lot here, churn is roughly 7-8% of
@@ -114,7 +114,7 @@ drift out of sync with training.
 - **The Dockerfile was not actually built or run** in the environment this
   project was developed in. It
   follows standard, defensible practice - separate dependency layer,
-  baked-in model artifact, a real `HEALTHCHECK` — but "I wrote a correct
+  baked-in model artifact, a real `HEALTHCHECK` - but "I wrote a correct
   Dockerfile" and "I confirmed this exact image builds and runs" are
   different claims, and only the first one is being made here.
 - **The trained model artifact is committed to the repo** for convenience,
